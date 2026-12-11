@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fccanalysis-pin(1) — FCCAnalyses Manual</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://fccanalyses.web.cern.ch/">FCCAnalyses</a>
+<nav class="breadcrumb">
+<a href="https://fccanalyses.web.cern.ch/man/">Manual Pages</a>
+<span>›</span>
+<span class="current">fccanalysis-pin(1)</span>
+</nav>
+</div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="sidebar-section"><h3>Commands</h3><ul>
+<li><a href="fccanalysis.html">fccanalysis</a></li>
+<li><a href="fccanalysis-build.html">fccanalysis-build</a></li>
+<li><a href="fccanalysis-combine.html">fccanalysis-combine</a></li>
+<li><a href="fccanalysis-final.html">fccanalysis-final</a></li>
+<li class="active"><a href="fccanalysis-pin.html">fccanalysis-pin</a></li>
+<li><a href="fccanalysis-plots.html">fccanalysis-plots</a></li>
+<li><a href="fccanalysis-run.html">fccanalysis-run</a></li>
+<li><a href="fccanalysis-submit.html">fccanalysis-submit</a></li>
+<li><a href="fccanalysis-test.html">fccanalysis-test</a></li>
+</ul></div>
+<div class="sidebar-section"><h3>Other</h3><ul>
+<li><a href="fccanalysis-script.html">fccanalysis-script</a></li>
+<li><a href="fccanalysis-final-script.html">fccanalysis-final-script</a></li>
+<li><a href="fccanalysis-plots-script.html">fccanalysis-plots-script</a></li>
+<li><a href="fccanalysis-combine-script.html">fccanalysis-combine-script</a></li>
+</ul></div>
+</nav>
+<main class="content">
+<div class="head" role="doc-pageheader" aria-label="Manual header
+  line"><span class="head-ltitle">FCCANALYSIS-PIN(1)</span>
+  <span class="head-vol">fccanalysis-pin man page</span>
+  <span class="head-rtitle">FCCANALYSIS-PIN(1)</span></div>
+<main class="manual-text">
+<section class="Sh">
+<h2 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h2>
+<p class="Pp"><b>fccanalysis-pin</b> &#x2013; pin the Key4hep stack version</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h2>
+<p class="Pp"><b>fccanalysis pin</b> [<b>-h</b> | <b>--help</b>] [<b>-c</b> |
+    <b>--clear</b>] [<b>-f</b> | <b>--force</b>] [<b>-s</b> | <b>--show</b>]</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h2>
+<p class="Pp"><b>fccanalysis-pin allows one to freeze the Key4hep stack version
+    for the local</b> copy of the FCCAnalyses. To create the &quot;pin&quot;
+    first make sure that you have sourced the desired Key4hep stack and after
+    that simply run</p>
+<dl class="Bl-tag">
+  <dt></dt>
+  <dd>fccanalysis pin
+    <p class="Pp"></p>
+  </dd>
+</dl>
+<br/>
+<p class="Pp">which will save the currently sourced stack into the pin.</p>
+<p class="Pp">In order to pin the analysis to any other stack source this stack
+    first.</p>
+<p class="Pp">The information about the stack (if pin is active) is stored in
+    file .fccana/stackpin inside the root of the FCCAnalyses.</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h2>
+<dl class="Bl-tag">
+  <dt id="h"><a class="permalink" href="#h"><b>-h</b>, <b>--help</b></a></dt>
+  <dd>Prints short help message and exits.</dd>
+  <dt id="c"><a class="permalink" href="#c"><b>-c</b>, <b>--clear</b></a></dt>
+  <dd>Clear current analysis pin (if active).</dd>
+  <dt id="f"><a class="permalink" href="#f"><b>-f</b>, <b>--force</b></a></dt>
+  <dd>Force recreation of the analysis pin (can be used to overwrite the current
+      pin).</dd>
+  <dt id="s"><a class="permalink" href="#s"><b>-s</b>, <b>--show</b></a></dt>
+  <dd>Show current stack in the pin (if active).</dd>
+</dl>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
+  ALSO</a></h2>
+<p class="Pp">fccanalysis(1)</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="BUGS"><a class="permalink" href="#BUGS">BUGS</a></h2>
+<p class="Pp">Many</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h2>
+<p class="Pp">There are many contributors to the FCCAnalyses framework, but the
+    principal authors are:
+  <br/>
+  Clement Helsens
+  <br/>
+  Valentin Volkl
+  <br/>
+  Gerardo Ganis</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="FCCANALYSES"><a class="permalink" href="#FCCANALYSES">FCCANALYSES</a></h2>
+<p class="Pp">Part of the FCCAnalyses framework.</p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="LINKS"><a class="permalink" href="#LINKS">LINKS</a></h2>
+<p class="Pp"><a class="Lk" href="https://hep-fcc.github.io/FCCAnalyses/">FCCAnalyses
+    webpage</a></p>
+<p class="Pp"><a class="Lk" href="https://github.com/HEP-FCC/FCCAnalyses/">FCCAnalyses
+    GitHub repository</a></p>
+<p class="Pp"><a class="Lk" href="https://fccsw-forum.web.cern.ch/">FCCSW
+    Forum</a></p>
+</section>
+<section class="Sh">
+<h2 class="Sh" id="CONTACT"><a class="permalink" href="#CONTACT">CONTACT</a></h2>
+<p class="Pp"><a class="Mt" href="mailto:FCC-PED-SoftwareAndComputing-Analysis@cern.ch">FCC-PED-SoftwareAndComputing-Analysis</a></p>
+</section>
+</main>
+<div class="foot" role="doc-pagefooter" aria-label="Manual footer
+  line"><span class="foot-left">0.14.0</span> <span class="foot-date">24 Sep
+  2025</span> <span class="foot-right">FCCANALYSIS-PIN(1)</span></div>
+</main>
+</div>
+</body>
+</html>
