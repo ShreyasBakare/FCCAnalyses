@@ -2,7 +2,7 @@ var searchData=
 [
   ['gamma_0',['gamma',['../classcontrib_1_1_valencia_info.html#af78cbe09edcd473fbffc71b6c82b892a',1,'contrib::ValenciaInfo::gamma()'],['../classcontrib_1_1_valencia_plugin.html#ad8b8c24f55904e1f4c8eac5c1c5d0402',1,'contrib::ValenciaPlugin::gamma()']]],
   ['gamma_5f_1',['gamma_',['../classcontrib_1_1_valencia_info.html#a2f938a04000ce805914da463f0f84420',1,'contrib::ValenciaInfo']]],
-  ['generated_20samples_2',['generated Samples',['../md__r_e_a_d_m_e.html#autotoc_md2',1,'Pre-generated Samples'],['../md__r_e_a_d_m_e.html#autotoc_md4',1,'Winter 2023 and Spring 2021 Pre-generated Samples']]],
+  ['generated_20samples_2',['generated Samples',['../index.html#autotoc_md2',1,'Pre-generated Samples'],['../index.html#autotoc_md4',1,'Winter 2023 and Spring 2021 Pre-generated Samples']]],
   ['get_3',['get',['../namespace_f_c_c_analyses_1_1_core_1_1_reconstructed_particle.html#a4c7ba01e456a603d78efdc735c77f5ec',1,'FCCAnalyses::Core::ReconstructedParticle::get()'],['../namespace_analysis_f_c_chh.html#a71a2c6150e2ccd785ad9c72212cdb178',1,'AnalysisFCChh::get()']]],
   ['get_5fall_5fsvs_4',['get_all_SVs',['../namespace_f_c_c_analyses_1_1_vertexing.html#a75a60aec88d8ab1185f5b81e2d5d4abf',1,'FCCAnalyses::Vertexing']]],
   ['get_5fall_5fvertices_5',['get_all_vertices',['../namespace_f_c_c_analyses_1_1_vertexing.html#a465fd1e161896e23a202eef559094e45',1,'FCCAnalyses::Vertexing::get_all_vertices(FCCAnalysesVertex PV, ROOT::VecOps::RVec&lt; FCCAnalysesVertex &gt; SV)'],['../namespace_f_c_c_analyses_1_1_vertexing.html#a438d3aaf6bdba2ca78738921835eef84',1,'FCCAnalyses::Vertexing::get_all_vertices(FCCAnalysesVertex PV, ROOT::VecOps::RVec&lt; ROOT::VecOps::RVec&lt; FCCAnalysesVertex &gt; &gt; SV)']]],
@@ -385,6 +385,5 @@ var searchData=
   ['gettruthtauleps_382',['getTruthTauLeps',['../namespace_analysis_f_c_chh.html#aefeab1bc7d3413577ee88b96c923a7f3',1,'AnalysisFCChh']]],
   ['gettruthzll_383',['getTruthZll',['../namespace_analysis_f_c_chh.html#aed9ad8c92f0418e9aab1a4888cf8f194',1,'AnalysisFCChh']]],
   ['gety_384',['getY',['../namespace_f_c_c_analyses_01_1_1_podio_source_01_1_1_reconstructed_particle.html#a42ff13f148d099a909bcb5c42977143e',1,'FCCAnalyses ::PodioSource ::ReconstructedParticle']]],
-  ['gmother_5find_385',['gmother_ind',['../struct_f_c_c_analyses_1_1_vertexing_1_1_f_c_c_analyses_vertex_m_c.html#ab47640247e6352d24232441389cb734d',1,'FCCAnalyses::Vertexing::FCCAnalysesVertexMC']]],
-  ['groups_2edox_386',['groups.dox',['../groups_8dox.html',1,'']]]
+  ['gmother_5find_385',['gmother_ind',['../struct_f_c_c_analyses_1_1_vertexing_1_1_f_c_c_analyses_vertex_m_c.html#ab47640247e6352d24232441389cb734d',1,'FCCAnalyses::Vertexing::FCCAnalysesVertexMC']]]
 ];

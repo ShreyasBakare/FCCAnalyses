@@ -1,0 +1,20 @@
+<map id="FCCAnalyses::ML::ONNXRuntime" name="FCCAnalyses::ML::ONNXRuntime">
+<area shape="rect" id="Node000001" title=" " alt="" coords="781,173,1006,198"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="449,5,587,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="602,27,680,40,720,51,758,66,798,90,833,119,884,173,879,172,830,123,794,94,755,71,718,56,678,45,602,32"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="449,71,587,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="602,92,678,101,757,118,820,143,873,172,867,172,818,148,756,123,678,106,602,97"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="454,165,582,206"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="597,183,783,185,778,186,597,188"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="435,304,601,329"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="616,310,686,300,756,280,792,261,826,239,876,200,881,198,829,243,795,266,758,284,687,305,616,315"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="214,277,293,302"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="308,304,351,313,437,320,432,320,350,318,307,309"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="437,239,599,279"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="308,281,439,268,434,269,309,286"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="5,269,131,310"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="146,287,216,289,210,290,146,292"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="615,252,684,244,756,232,812,215,859,200,864,198,814,220,757,237,685,250,615,257"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="180,197,326,222"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="341,223,439,244,434,244,341,229"/>
+</map>

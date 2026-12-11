@@ -25,9 +25,16 @@
 var NAVTREE =
 [
   [ "FCCAnalyses", "index.html", [
-    [ "Where to start", "index.html#mainpage_start", null ],
-    [ "Links", "index.html#mainpage_links", null ],
-    [ "Topics", "topics.html", "topics" ],
+    [ "Quick Start", "index.html#autotoc_md1", null ],
+    [ "Pre-generated Samples", "index.html#autotoc_md2", [
+      [ "Access", "index.html#autotoc_md3", null ],
+      [ "Winter 2023 and Spring 2021 Pre-generated Samples", "index.html#autotoc_md4", null ],
+      [ "Sample Metadata", "index.html#autotoc_md5", null ]
+    ] ],
+    [ "Documentation", "index.html#autotoc_md6", null ],
+    [ "Contributing", "index.html#autotoc_md7", [
+      [ "Code Formating", "index.html#autotoc_md8", null ]
+    ] ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -55,10 +62,7 @@ var NAVTREE =
         [ "Functions", "globals_func.html", null ],
         [ "Macros", "globals_defs.html", null ]
       ] ]
-    ] ],
-    [ "Website", "^https://fccanalyses.web.cern.ch/", null ],
-    [ "EDM4hep", "^https://cern.ch/edm4hep", null ],
-    [ "RDataFrame", "^https://root.cern/doc/master/classROOT_1_1RDataFrame.html", null ]
+    ] ]
   ] ]
 ];
 

@@ -1,4 +1,4 @@
-<!-- HTML header for doxygen 1.18.0-->
+<!-- HTML header for doxygen 1.9.8-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
 <head>
@@ -9,8 +9,8 @@
 <link rel="icon" type="image/x-icon" href="/FCCAnalyses/img/favicon.ico">
 <title>FCCAnalyses: analyzers/FCCAnalyses/Jets/Clustering.cc File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="codefolding.js"></script>
-<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
@@ -24,9 +24,8 @@ MathJax.Hub.Config({
   jax: ["input/TeX","output/HTML-CSS"],
 });
 </script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" async="async" src="@MATHJAX_RELPATH@/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -35,7 +34,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.13.1</span>
+   <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
   </td>
  </tr>
@@ -129,6 +128,56 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_clustering_8c
 <code>#include &quot;fastjet/JetDefinition.hh&quot;</code><br />
 <code>#include &quot;fastjet/PseudoJet.hh&quot;</code><br />
 <code>#include &quot;fastjet/Selector.hh&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Include dependency graph for Clustering.cc:</div>
+<div class="dyncontent">
+<div class="center"><img src="_clustering_8cc__incl.png" border="0" usemap="#aanalyzers_2_f_c_c_analyses_2_jets_2_clustering_8cc" loading="lazy" alt=""/></div>
+<map name="aanalyzers_2_f_c_c_analyses_2_jets_2_clustering_8cc" id="aanalyzers_2_f_c_c_analyses_2_jets_2_clustering_8cc">
+<area shape="rect" title=" " alt="" coords="1881,5,2044,46"/>
+<area shape="rect" href="_clustering_8h.html" title=" " alt="" coords="756,102,962,127"/>
+<area shape="poly" title=" " alt="" coords="1878,34,978,106,977,101,1883,33"/>
+<area shape="rect" title=" " alt="" coords="1761,183,1914,208"/>
+<area shape="poly" title=" " alt="" coords="1883,34,1852,45,1823,57,1797,73,1776,95,1770,114,1776,134,1789,154,1808,174,1803,172,1785,158,1771,136,1764,114,1771,93,1793,69,1820,52,1850,40,1878,35"/>
+<area shape="rect" title=" " alt="" coords="1991,102,2111,127"/>
+<area shape="poly" title=" " alt="" coords="1984,44,2031,92,2026,90,1982,49"/>
+<area shape="rect" title=" " alt="" coords="2135,102,2199,127"/>
+<area shape="poly" title=" " alt="" coords="2011,44,2124,92,2128,96,2123,95,2122,96,2010,49"/>
+<area shape="rect" href="_external_recombiner_8h.html" title=" " alt="" coords="1786,94,1966,135"/>
+<area shape="poly" title=" " alt="" coords="1946,45,1908,85,1905,81,1941,48"/>
+<area shape="rect" href="_valencia_plugin_8h.html" title=" " alt="" coords="1530,94,1710,135"/>
+<area shape="poly" title=" " alt="" coords="1887,46,1713,92,1712,87,1882,47"/>
+<area shape="rect" title=" " alt="" coords="2223,102,2364,127"/>
+<area shape="poly" title=" " alt="" coords="2039,44,2235,97,2230,97,2038,49"/>
+<area shape="rect" title=" " alt="" coords="2388,102,2514,127"/>
+<area shape="poly" title=" " alt="" coords="2045,35,2199,59,2377,91,2394,98,2389,97,2376,97,2199,64,2045,41"/>
+<area shape="rect" title=" " alt="" coords="5,183,126,208"/>
+<area shape="poly" title=" " alt="" coords="753,123,482,149,141,185,141,180,481,143,758,123"/>
+<area shape="rect" title=" " alt="" coords="149,183,270,208"/>
+<area shape="poly" title=" " alt="" coords="758,126,543,153,285,185,285,180,543,147,753,127"/>
+<area shape="rect" title=" " alt="" coords="294,183,352,208"/>
+<area shape="poly" title=" " alt="" coords="758,125,578,149,367,185,367,180,577,144,752,126"/>
+<area shape="rect" title=" " alt="" coords="376,183,433,208"/>
+<area shape="poly" title=" " alt="" coords="766,128,619,152,448,185,448,179,618,147,760,128"/>
+<area shape="rect" title=" " alt="" coords="457,183,618,208"/>
+<area shape="poly" title=" " alt="" coords="812,128,602,181,601,176,807,128"/>
+<area shape="rect" title=" " alt="" coords="1380,183,1559,208"/>
+<area shape="poly" title=" " alt="" coords="953,125,1367,180,1362,181,953,130"/>
+<area shape="rect" title=" " alt="" coords="642,183,849,208"/>
+<area shape="poly" title=" " alt="" coords="844,127,776,176,774,171,839,128"/>
+<area shape="poly" title=" " alt="" coords="963,119,1306,142,1748,182,1743,182,1306,147,962,124"/>
+<area shape="rect" title=" " alt="" coords="873,183,1069,208"/>
+<area shape="poly" title=" " alt="" coords="877,125,944,174,939,173,875,130"/>
+<area shape="rect" title=" " alt="" coords="1092,183,1236,208"/>
+<area shape="poly" title=" " alt="" coords="906,125,1105,178,1100,178,906,130"/>
+<area shape="rect" title=" " alt="" coords="1260,183,1356,208"/>
+<area shape="poly" title=" " alt="" coords="932,125,1247,182,1242,182,931,130"/>
+<area shape="poly" title=" " alt="" coords="1869,134,1852,171,1849,166,1864,136"/>
+<area shape="poly" title=" " alt="" coords="1585,135,1507,178,1505,173,1580,136"/>
+<area shape="poly" title=" " alt="" coords="1675,133,1793,177,1787,177,1674,138"/>
+<area shape="rect" title=" " alt="" coords="1584,183,1737,208"/>
+<area shape="poly" title=" " alt="" coords="1631,133,1649,170,1645,167,1629,137"/>
+</map>
+</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>

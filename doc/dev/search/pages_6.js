@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['links_0',['Links',['../index.html#mainpage_links',1,'']]]
+  ['metadata_0',['Sample Metadata',['../index.html#autotoc_md5',1,'']]]
 ];

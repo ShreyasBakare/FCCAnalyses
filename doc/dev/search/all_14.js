@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['sample_20metadata_0',['Sample Metadata',['../md__r_e_a_d_m_e.html#autotoc_md5',1,'']]],
-  ['samples_1',['Samples',['../md__r_e_a_d_m_e.html#autotoc_md2',1,'Pre-generated Samples'],['../md__r_e_a_d_m_e.html#autotoc_md4',1,'Winter 2023 and Spring 2021 Pre-generated Samples']]],
+  ['sample_20metadata_0',['Sample Metadata',['../index.html#autotoc_md5',1,'']]],
+  ['samples_1',['Samples',['../index.html#autotoc_md2',1,'Pre-generated Samples'],['../index.html#autotoc_md4',1,'Winter 2023 and Spring 2021 Pre-generated Samples']]],
   ['scores_2',['scores',['../classjet_flavour_helper_1_1_jet_flavour_helper.html#a03d8edf0968c8bcbbfc05af186c35637',1,'jetFlavourHelper::JetFlavourHelper']]],
   ['sel_5fabstype_3',['sel_absType',['../struct_f_c_c_analyses_1_1_core_1_1_reconstructed_particle_1_1sel__abs_type.html',1,'FCCAnalyses::Core::ReconstructedParticle::sel_absType'],['../struct_f_c_c_analyses_1_1_core_1_1_reconstructed_particle_1_1sel__abs_type.html#a2c45c61145f657aaf11269de903fb056',1,'FCCAnalyses::Core::ReconstructedParticle::sel_absType::sel_absType()']]],
   ['sel_5faxis_4',['sel_axis',['../struct_f_c_c_analyses_1_1_core_1_1_reconstructed_particle_1_1sel__axis.html',1,'FCCAnalyses::Core::ReconstructedParticle::sel_axis'],['../struct_f_c_c_analyses_1_1_core_1_1_reconstructed_particle_1_1sel__axis.html#a74d5dc77faef5513a3ea5a8763a1a50c',1,'FCCAnalyses::Core::ReconstructedParticle::sel_axis::sel_axis()']]],
@@ -48,9 +48,8 @@ var searchData=
   ['sortbypt_45',['sortByPt',['../namespace_f_c_c_analyses_01_1_1_podio_source_01_1_1_reconstructed_particle.html#a811c15aee83e82ab08843d45d9a3e017',1,'FCCAnalyses ::PodioSource ::ReconstructedParticle']]],
   ['sortparticlecollection_46',['SortParticleCollection',['../namespace_analysis_f_c_chh.html#a96e28a952fcec426616ebdb188027dcc',1,'AnalysisFCChh']]],
   ['sphericityfit_47',['sphericityFit',['../struct_f_c_c_analyses_1_1_event_shape_1_1sphericity_fit.html',1,'FCCAnalyses::EventShape::sphericityFit'],['../struct_f_c_c_analyses_1_1_event_shape_1_1sphericity_fit.html#aac44c67b174012a314879b474af5760c',1,'FCCAnalyses::EventShape::sphericityFit::sphericityFit()']]],
-  ['spring_202021_20pre_20generated_20samples_48',['Winter 2023 and Spring 2021 Pre-generated Samples',['../md__r_e_a_d_m_e.html#autotoc_md4',1,'']]],
-  ['start_49',['Quick Start',['../md__r_e_a_d_m_e.html#autotoc_md1',1,'']]],
-  ['start_50',['Where to start',['../index.html#mainpage_start',1,'']]],
-  ['stride_51',['stride',['../struct_f_c_c_analyses_01_1_1_event_filter_1_1stride.html',1,'FCCAnalyses ::EventFilter::stride'],['../struct_f_c_c_analyses_01_1_1_event_filter_1_1stride.html#ad8b6be1b201b5670ce0bdde380a1d4ff',1,'FCCAnalyses ::EventFilter::stride::stride()']]],
-  ['sum_5ftlv_5fconstituents_52',['sum_tlv_constituents',['../namespace_f_c_c_analyses_1_1_jets_1_1_constituents.html#aa69f25739e05d83be4a1ce768ee6c7f6',1,'FCCAnalyses::Jets::Constituents']]]
+  ['spring_202021_20pre_20generated_20samples_48',['Winter 2023 and Spring 2021 Pre-generated Samples',['../index.html#autotoc_md4',1,'']]],
+  ['start_49',['Quick Start',['../index.html#autotoc_md1',1,'']]],
+  ['stride_50',['stride',['../struct_f_c_c_analyses_01_1_1_event_filter_1_1stride.html',1,'FCCAnalyses ::EventFilter::stride'],['../struct_f_c_c_analyses_01_1_1_event_filter_1_1stride.html#ad8b6be1b201b5670ce0bdde380a1d4ff',1,'FCCAnalyses ::EventFilter::stride::stride()']]],
+  ['sum_5ftlv_5fconstituents_51',['sum_tlv_constituents',['../namespace_f_c_c_analyses_1_1_jets_1_1_constituents.html#aa69f25739e05d83be4a1ce768ee6c7f6',1,'FCCAnalyses::Jets::Constituents']]]
 ];

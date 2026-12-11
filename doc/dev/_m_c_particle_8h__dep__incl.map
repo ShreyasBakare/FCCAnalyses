@@ -1,0 +1,9 @@
+<map id="analyzers/FCCAnalyses/Core/MCParticle.h" name="analyzers/FCCAnalyses/Core/MCParticle.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="193,5,357,46"/>
+<area shape="rect" id="Node000002" href="$_m_c_particle_8cc.html" title=" " alt="" coords="5,94,169,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,52,131,96,128,91,216,53"/>
+<area shape="rect" id="Node000003" href="$_heavy_flavour_8cc.html" title=" " alt="" coords="193,94,357,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="277,60,277,95,273,92,273,64"/>
+<area shape="rect" id="Node000004" href="$_fitter_simple_8cc.html" title=" " alt="" coords="381,94,553,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="333,50,426,93,421,94,332,55"/>
+</map>

@@ -1,4 +1,4 @@
-<!-- HTML header for doxygen 1.18.0-->
+<!-- HTML header for doxygen 1.9.8-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
 <head>
@@ -9,8 +9,8 @@
 <link rel="icon" type="image/x-icon" href="/FCCAnalyses/img/favicon.ico">
 <title>FCCAnalyses: FCCAnalyses</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="codefolding.js"></script>
-<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
@@ -24,9 +24,8 @@ MathJax.Hub.Config({
   jax: ["input/TeX","output/HTML-CSS"],
 });
 </script>
-<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<script type="text/javascript" async="async" src="@MATHJAX_RELPATH@/MathJax.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
-<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
@@ -35,7 +34,7 @@ MathJax.Hub.Config({
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.13.1</span>
+   <div id="projectname">FCCAnalyses<span id="projectnumber">&#160;0.14.0</span>
    </div>
   </td>
  </tr>
@@ -121,31 +120,43 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
   <div class="headertitle"><div class="title"><a class="el" href="namespace_f_c_c_analyses.html">FCCAnalyses</a> </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>FCCAnalyses provides C++ analyzers for FCC-ee physics studies built on <a href="https://root.cern/doc/master/classROOT_1_1RDataFrame.html">ROOT RDataFrame</a>. Each analyzer is a callable struct or free function you drop directly into a <span class="tt">Define</span> or <span class="tt">Filter</span> call.</p>
-<h1 class="doxsection"><a class="anchor" id="mainpage_start"></a>
-Where to start</h1>
-<table class="markdownTable">
-<tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Group  </th><th class="markdownTableHeadNone">What it covers  </th></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="group__grp__kinematics.html" title="Kinematics">Kinematics</a>  </td><td class="markdownTableBodyNone">pt, eta, phi, mass, charge — template getters shared by MC and reco particles  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="group__grp__mcparticle.html" title="MCParticle">MCParticle</a>  </td><td class="markdownTableBodyNone">MC truth: PDG IDs, generator/sim status, vertices, decay trees, lepton origin  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="group__grp__reconparticle.html" title="ReconstructedParticle">ReconstructedParticle</a>  </td><td class="markdownTableBodyNone">Reco particles: selection, kinematics, resonance building, recoil mass  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="group__grp__vertexing.html" title="Vertexing">Vertexing</a>  </td><td class="markdownTableBodyNone">Secondary vertex finding and track-to-vertex utilities  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="group__grp__jets.html" title="Jets">Jets</a>  </td><td class="markdownTableBodyNone">Jet clustering (FastJet interface) and jet constituent tools  </td></tr>
-</table>
-<h1 class="doxsection"><a class="anchor" id="mainpage_links"></a>
-Links</h1>
-<ul>
-<li><a href="https://fccanalyses.web.cern.ch/">FCCAnalyses website and tutorials</a></li>
-<li><a href="https://cern.ch/edm4hep">EDM4hep data model</a></li>
-<li><a href="https://github.com/HEP-FCC/FCCAnalyses">Source on GitHub</a> </li>
-</ul>
-</div></div><!-- PageDoc -->
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p><a href="https://zenodo.org/doi/10.5281/zenodo.4767810"><img src="https://zenodo.org/badge/177151745.svg" alt="DOI" style="pointer-events: none;" class="inline"/></a></p>
+<p><span class="tt">master</span>: <a href="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/test.yml"><img src="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/test.yml/badge.svg" alt="test" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/docs.yml"><img src="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/docs.yml/badge.svg" alt="docs" style="pointer-events: none;" class="inline"/></a> <a href="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/bench.yml"><img src="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/bench.yml/badge.svg" alt="bench" style="pointer-events: none;" class="inline"/></a></p>
+<p><span class="tt">pre-edm4hep1</span>: <a href="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/test.yml"><img src="https://github.com/HEP-FCC/FCCAnalyses/actions/workflows/test.yml/badge.svg?branch=pre-edm4hep1" alt="test-pre-edm4hep1" style="pointer-events: none;" class="inline"/></a></p>
+<p>Common framework for FCC related analyses. This framework allows one to write full analysis, taking <a href="https://github.com/key4hep/EDM4hep">EDM4hep</a> input ROOT files and producing the plots.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Quick Start</h1>
+<p>Running analysis script can be done using <span class="tt">fccanalysis</span> command which is shipped in Key4hep stack:</p>
+<div class="fragment"><div class="line">source /cvmfs/sw.hsf.org/key4hep/setup.sh</div>
+<div class="line">fccanalysis run analysis_script.py</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Pre-generated Samples</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Access</h2>
+<p>To have read access to the FCC pre-generated samples, one needs to be subscribed to the following e-group (with owner approval): <span class="tt">fcc-eos-access</span>.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Winter 2023 and Spring 2021 Pre-generated Samples</h2>
+<p>In order to run over pre-generated samples from <span class="tt">winter2023</span> or <span class="tt">spring2021</span> campaigns one needs to compile <span class="tt">pre-edm4hep1</span> branch of the <a class="el" href="namespace_f_c_c_analyses.html">FCCAnalyses</a> in the <span class="tt">2024-03-10</span> release:</p>
+<div class="fragment"><div class="line">source /cvmfs/sw.hsf.org/key4hep/setup.sh -r 2024-03-10</div>
+<div class="line">git clone --branch pre-edm4hep1 git@github.com:HEP-FCC/FCCAnalyses.git</div>
+<div class="line">cd FCCAnalyses</div>
+<div class="line">source ./setup.sh</div>
+<div class="line">fccanalysis build -j 8</div>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Sample Metadata</h2>
+<p>All sample information, including Key4hep stack used for the campaign, is collected at the <a href="https://fcc-physics-events.web.cern.ch/">FCC Physics Events</a> website.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Documentation</h1>
+<p>Detailed documentation can be found at the <a href="https://fccanalyses.web.cern.ch/">FCCAnalyses</a> webpage.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Contributing</h1>
+<p>As usual, if you aim at contributing to the repository, please fork it, develop your feature/analysis and submit a pull requests.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Code Formating</h2>
+<p>The preferred style of the C++ code in the <a href="https://fccanalyses.web.cern.ch/">FCCAnalyses</a> is LLVM, which is checked by a CI job.</p>
+<p>To apply formatting to a file: </p><div class="fragment"><div class="line">clang-format -i -style=file /path/to/file.cpp</div>
+</div><!-- fragment --> </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->

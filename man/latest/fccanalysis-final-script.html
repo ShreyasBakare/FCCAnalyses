@@ -1,38 +1,93 @@
 <!DOCTYPE html>
-<html>
-<!-- This is an automatically generated file.  Do not edit.
-   Manpage for fccanalysis-final-script
-   Contact FCC-PED-SoftwareAndComputing-Analysis@cern.ch to correct errors or typos.
- -->
+<html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <link rel="stylesheet" href="../../css/mandoc.css" type="text/css" media="all"/>
-  <title>FCCANALYSIS-FINAL-SCRIPT(7)</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fccanalysis-final-script — FCCAnalyses Manual</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<table class="head">
-  <tr>
-    <td class="head-ltitle">FCCANALYSIS-FINAL-SCRIPT(7)</td>
-    <td class="head-vol">fccanalysis-final-script man page</td>
-    <td class="head-rtitle">FCCANALYSIS-FINAL-SCRIPT(7)</td>
-  </tr>
-</table>
-<div class="manual-text">
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://fccanalyses.web.cern.ch/">FCCAnalyses</a>
+<nav class="breadcrumb">
+<a href="index.html">Manual Pages</a>
+<span>›</span>
+<span class="current">fccanalysis-final-script</span>
+</nav>
+<div class="ver-pick">
+<label for="ver-select">Version</label>
+<select id="ver-select">
+<option value="latest">Latest</option>
+<option value="dev">Dev</option>
+<option value="pre-edm4hep1">pre-edm4hep1</option>
+</select>
+</div>
+</div>
+</header>
+<script>
+(function(){
+  var KEY="fccanalyses-man-ver";
+  var sel=document.getElementById("ver-select");
+  var m=location.pathname.match(/\/man\/(latest|dev|pre-edm4hep1)\//);
+  var ver;
+  if(m){
+    ver=m[1];
+    try{localStorage.setItem(KEY,ver);}catch(e){}
+  } else {
+    try{ver=localStorage.getItem(KEY)||"latest";}catch(e){ver="latest";}
+  }
+  sel.value=ver;
+  sel.addEventListener("change",function(){
+    var newVer=this.value;
+    try{localStorage.setItem(KEY,newVer);}catch(e){}
+    var m2=location.pathname.match(/\/man\/(?:latest|dev|pre-edm4hep1)\/(.*)/);
+    var file=m2?(m2[1]||"fccanalysis.html"):"fccanalysis.html";
+    if(!file||file==="index.html") file="fccanalysis.html";
+    location.href=location.origin+"/FCCAnalyses/man/"+newVer+"/"+file;
+  });
+})();
+</script>
+<div class="layout">
+<nav class="sidebar">
+<div class="sidebar-section"><h3>Commands</h3><ul>
+<li><a href="fccanalysis.html">fccanalysis</a></li>
+<li><a href="fccanalysis-build.html">fccanalysis-build</a></li>
+<li><a href="fccanalysis-combine.html">fccanalysis-combine</a></li>
+<li><a href="fccanalysis-final.html">fccanalysis-final</a></li>
+<li><a href="fccanalysis-pin.html">fccanalysis-pin</a></li>
+<li><a href="fccanalysis-plots.html">fccanalysis-plots</a></li>
+<li><a href="fccanalysis-run.html">fccanalysis-run</a></li>
+<li><a href="fccanalysis-submit.html">fccanalysis-submit</a></li>
+<li><a href="fccanalysis-test.html">fccanalysis-test</a></li>
+</ul></div>
+<div class="sidebar-section"><h3>Other</h3><ul>
+<li><a href="fccanalysis-script.html">fccanalysis-script</a></li>
+<li class="active"><a href="fccanalysis-final-script.html">fccanalysis-final-script</a></li>
+<li><a href="fccanalysis-plots-script.html">fccanalysis-plots-script</a></li>
+<li><a href="fccanalysis-combine-script.html">fccanalysis-combine-script</a></li>
+</ul></div>
+</nav>
+<main class="content">
+<div class="head" role="doc-pageheader" aria-label="Manual header
+  line"><span class="head-ltitle">FCCANALYSIS-FINAL-SCRIPT(7)</span>
+  <span class="head-vol">fccanalysis-final-script man page</span>
+  <span class="head-rtitle">FCCANALYSIS-FINAL-SCRIPT(7)</span></div>
+<main class="manual-text">
 <section class="Sh">
-<h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
+<h2 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h2>
 <p class="Pp"><b>fccanalysis-final-script</b> &#x2013; analysis script for the
     final stage of the analysis</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
+<h2 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h2>
 <dl class="Bl-tag">
   <dt></dt>
   <dd>*</dd>
 </dl>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
+<h2 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h2>
 <p class="Pp">The analysis script for the final stage of the analysis is
     expected to be a valid Python script containing definitions of the cuts and
     the final histograms. To run the final stage do</p>
@@ -44,7 +99,7 @@
 </dl>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="ATTRIBUTES"><a class="permalink" href="#ATTRIBUTES">ATTRIBUTES</a></h1>
+<h2 class="Sh" id="ATTRIBUTES"><a class="permalink" href="#ATTRIBUTES">ATTRIBUTES</a></h2>
 <p class="Pp">User can use the following global attributes to control the
     behavior of the final analysis stage.</p>
 <dl class="Bl-tag">
@@ -122,16 +177,16 @@
 <p class="Pp">This section is under construction. You are invited to help :)</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
-  ALSO</a></h1>
+<h2 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
+  ALSO</a></h2>
 <p class="Pp">fccanalysis(1), fccanalysis-final(1)</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="BUGS"><a class="permalink" href="#BUGS">BUGS</a></h1>
+<h2 class="Sh" id="BUGS"><a class="permalink" href="#BUGS">BUGS</a></h2>
 <p class="Pp">Many</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
+<h2 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h2>
 <p class="Pp">There are many contributors to the FCCAnalyses framework, but the
     principal authors are:
   <br/>
@@ -142,11 +197,11 @@
   Gerardo Ganis</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="FCCANALYSES"><a class="permalink" href="#FCCANALYSES">FCCANALYSES</a></h1>
+<h2 class="Sh" id="FCCANALYSES"><a class="permalink" href="#FCCANALYSES">FCCANALYSES</a></h2>
 <p class="Pp">Part of the FCCAnalyses framework.</p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="LINKS"><a class="permalink" href="#LINKS">LINKS</a></h1>
+<h2 class="Sh" id="LINKS"><a class="permalink" href="#LINKS">LINKS</a></h2>
 <p class="Pp"><a class="Lk" href="https://hep-fcc.github.io/FCCAnalyses/">FCCAnalyses
     webpage</a></p>
 <p class="Pp"><a class="Lk" href="https://github.com/HEP-FCC/FCCAnalyses/">FCCAnalyses
@@ -155,15 +210,14 @@
     Forum</a></p>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="CONTACT"><a class="permalink" href="#CONTACT">CONTACT</a></h1>
+<h2 class="Sh" id="CONTACT"><a class="permalink" href="#CONTACT">CONTACT</a></h2>
 <p class="Pp"><a class="Mt" href="mailto:FCC-PED-SoftwareAndComputing-Analysis@cern.ch">FCC-PED-SoftwareAndComputing-Analysis</a></p>
 </section>
+</main>
+<div class="foot" role="doc-pagefooter" aria-label="Manual footer
+  line"><span class="foot-left">0.14.0</span> <span class="foot-date">13 Nov
+  2025</span> <span class="foot-right">FCCANALYSIS-FINAL-SCRIPT(7)</span></div>
+</main>
 </div>
-<table class="foot">
-  <tr>
-    <td class="foot-date">13 Nov 2025</td>
-    <td class="foot-os">0.13.1</td>
-  </tr>
-</table>
 </body>
 </html>

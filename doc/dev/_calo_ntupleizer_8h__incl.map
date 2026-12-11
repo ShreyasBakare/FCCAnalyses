@@ -1,0 +1,21 @@
+<map id="analyzers/FCCAnalyses/CaloNtupleizer.h" name="analyzers/FCCAnalyses/CaloNtupleizer.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="550,5,713,46"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,63,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="547,29,452,36,332,48,203,67,75,97,71,98,69,93,73,91,202,62,332,42,452,31,552,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="87,102,144,127"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="547,32,368,53,262,71,157,97,153,98,152,93,156,91,261,66,367,48,552,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="168,102,289,127"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="552,42,301,97,288,100,287,94,300,91,547,42"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="313,102,515,127"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="585,46,459,98,458,93,579,47"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="539,94,724,135"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="633,45,633,80,629,77,629,48"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="748,102,907,127"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="676,44,789,95,783,95,675,49"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="931,102,1113,127"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="714,42,955,98,950,98,713,48"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1137,102,1222,127"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="714,30,903,51,1015,69,1125,91,1136,97,1131,96,1124,97,1014,74,902,57,713,36"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1246,102,1366,127"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="713,30,948,51,1092,68,1234,91,1252,98,1247,97,1234,97,1091,74,948,56,713,35"/>
+</map>

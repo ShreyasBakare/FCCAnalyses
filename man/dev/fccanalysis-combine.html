@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>fccanalysis-combine(1) — FCCAnalyses Manual</title>
+<title>fccanalysis-combine — FCCAnalyses Manual</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,12 +11,43 @@
 <div class="header-inner">
 <a class="brand" href="https://fccanalyses.web.cern.ch/">FCCAnalyses</a>
 <nav class="breadcrumb">
-<a href="https://fccanalyses.web.cern.ch/man/">Manual Pages</a>
+<a href="index.html">Manual Pages</a>
 <span>›</span>
-<span class="current">fccanalysis-combine(1)</span>
+<span class="current">fccanalysis-combine</span>
 </nav>
+<div class="ver-pick">
+<label for="ver-select">Version</label>
+<select id="ver-select">
+<option value="latest">Latest</option>
+<option value="dev">Dev</option>
+<option value="pre-edm4hep1">pre-edm4hep1</option>
+</select>
+</div>
 </div>
 </header>
+<script>
+(function(){
+  var KEY="fccanalyses-man-ver";
+  var sel=document.getElementById("ver-select");
+  var m=location.pathname.match(/\/man\/(latest|dev|pre-edm4hep1)\//);
+  var ver;
+  if(m){
+    ver=m[1];
+    try{localStorage.setItem(KEY,ver);}catch(e){}
+  } else {
+    try{ver=localStorage.getItem(KEY)||"latest";}catch(e){ver="latest";}
+  }
+  sel.value=ver;
+  sel.addEventListener("change",function(){
+    var newVer=this.value;
+    try{localStorage.setItem(KEY,newVer);}catch(e){}
+    var m2=location.pathname.match(/\/man\/(?:latest|dev|pre-edm4hep1)\/(.*)/);
+    var file=m2?(m2[1]||"fccanalysis.html"):"fccanalysis.html";
+    if(!file||file==="index.html") file="fccanalysis.html";
+    location.href=location.origin+"/FCCAnalyses/man/"+newVer+"/"+file;
+  });
+})();
+</script>
 <div class="layout">
 <nav class="sidebar">
 <div class="sidebar-section"><h3>Commands</h3><ul>

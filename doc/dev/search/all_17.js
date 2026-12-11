@@ -27,9 +27,8 @@ var searchData=
   ['vertexfitter_24',['VertexFitter',['../namespace_f_c_c_analyses_1_1_vertexing_1_1_fitter_simple.html#a157ddf6a30a6b578dc1e70125620845a',1,'FCCAnalyses::Vertexing::FitterSimple']]],
   ['vertexfitter_5ftk_25',['VertexFitter_Tk',['../namespace_f_c_c_analyses_1_1_vertexing_1_1_fitter_simple.html#a75555a4ceac3adc18e3bc09ad49df902',1,'FCCAnalyses::Vertexing::FitterSimple::VertexFitter_Tk(int Primary, ROOT::VecOps::RVec&lt; edm4hep::TrackState &gt; tracks, bool BeamSpotConstraint=false, double sigmax=0., double sigmay=0., double sigmaz=0., double bsc_x=0., double bsc_y=0., double bsc_z=0., bool ComputeMomentaAtVertex=true)'],['../namespace_f_c_c_analyses_1_1_vertexing_1_1_fitter_simple.html#a6486470cde0f05b72db0eb976e528872',1,'FCCAnalyses::Vertexing::FitterSimple::VertexFitter_Tk(int Primary, ROOT::VecOps::RVec&lt; edm4hep::TrackState &gt; tracks, const ROOT::VecOps::RVec&lt; edm4hep::TrackState &gt; &amp;alltracks, bool BeamSpotConstraint, double bsc_sigmax, double bsc_sigmay, double bsc_sigmaz, double bsc_x, double bsc_y, double bsc_z, bool ComputeMomentaAtVertex)']]],
   ['vertexfitterfullbilloir_26',['VertexFitterFullBilloir',['../namespace_f_c_c_analyses_1_1_vertexing_1_1_fitter_acts.html#aba116681ac521aff7ea9ba7d89c04a32',1,'FCCAnalyses::Vertexing::FitterActs']]],
-  ['vertexing_27',['Vertexing',['../group__grp__vertexing.html',1,'']]],
-  ['vertexing_2ecc_28',['Vertexing.cc',['../_vertexing_8cc.html',1,'']]],
-  ['vertexing_2eh_29',['Vertexing.h',['../_vertexing_8h.html',1,'']]],
-  ['vertexseed_5fbest_30',['VertexSeed_best',['../namespace_f_c_c_analyses_1_1_vertexing_1_1_finder_l_c_f_i_plus.html#a87f90f250d73946da52875e5980b5fe3',1,'FCCAnalyses::Vertexing::FinderLCFIPlus']]],
-  ['vtx_31',['vtx',['../struct_f_c_c_analyses_1_1_vertexing_1_1_f_c_c_analyses_v0.html#a90e0f23f41a35c7bc93bd1c55c188704',1,'FCCAnalyses::Vertexing::FCCAnalysesV0']]]
+  ['vertexing_2ecc_27',['Vertexing.cc',['../_vertexing_8cc.html',1,'']]],
+  ['vertexing_2eh_28',['Vertexing.h',['../_vertexing_8h.html',1,'']]],
+  ['vertexseed_5fbest_29',['VertexSeed_best',['../namespace_f_c_c_analyses_1_1_vertexing_1_1_finder_l_c_f_i_plus.html#a87f90f250d73946da52875e5980b5fe3',1,'FCCAnalyses::Vertexing::FinderLCFIPlus']]],
+  ['vtx_30',['vtx',['../struct_f_c_c_analyses_1_1_vertexing_1_1_f_c_c_analyses_v0.html#a90e0f23f41a35c7bc93bd1c55c188704',1,'FCCAnalyses::Vertexing::FCCAnalysesV0']]]
 ];
